@@ -8,4 +8,4 @@ O projeto está em desenvolvimento na sua primeira versão: **v0.1.0 alpha**
 ## Como acessar as versões? 🎮
 1. Role a tela até encontrar *"Release"* (ou lançamento).
 2. Clique no texto em azul logo abaixo com Tag e uma etiqueta ao lado
-3. Os tipos de versões já estarão com as tags corretas. Clique na tag do que corresponde a versão que você quer procurar. 
+3. Os tipos de versões já estarão com as tags corretas. Clique no nome da tag do que corresponde o tipo da versão que você quer procurar. **(ex:Alpha, Beta, Release, Fix Versions)**
